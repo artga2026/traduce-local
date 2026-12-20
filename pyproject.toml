@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "traduce-local"
+version = "0.1.0"
+description = "Glosario comercial ES/IT/EN local: traduce frases conocidas, marca las dudosas, diccionario editable. Skill + CLI, sin nube ni claves."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Gaston" }]
+keywords = ["translation", "glossary", "spanish", "italian", "english", "cli", "skill"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+
+[project.scripts]
+traduce-local = "traducelocal.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
